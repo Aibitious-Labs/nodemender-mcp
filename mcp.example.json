@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "nodemender": {
+      "url": "https://mcp.nodemender.com/mcp"
+    }
+  }
+}
