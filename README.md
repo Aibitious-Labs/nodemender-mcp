@@ -1,4 +1,6 @@
 # NodeMender for Linux VPS monitoring
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aibitious-labs-nodemender-mcp-bedca63c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aibitious-labs-nodemender-mcp-bedca63c)
+
 
 [NodeMender](https://nodemender.com/) connects servers you manage to ChatGPT and compatible MCP clients. Check which enrolled hosts are online, inspect systemd services and read permitted logs. Review signed operation receipts to see what happened on a host.
 
